@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+.venv/
+env/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+*.env
+
+# Databases
+*.db
+*.sqlite3
+
+# Alembic migrations cache
+alembic/versions/__pycache__/
+alembic/__pycache__/
+
+# Coverage / Testing
+.coverage
+htmlcov/
+.tox/
+pytest_cache/
+.pytest_cache/
+.cache/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Docker
+*.pid
+*.tar
+*.bak
